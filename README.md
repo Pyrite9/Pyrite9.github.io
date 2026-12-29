@@ -12,7 +12,7 @@
 |---|---|
 | `index.html` | 본문 (Hero, About, Projects, VRChat Gimmicks, Working with AI, Skills, Experience, Certifications, Contact). Working with AI 내용은 HTML에 직접 작성 |
 | `style.css` | 스타일, light/dark 토큰 |
-| `script.js` | 테마 토글, `data/projects.json`·`data/booth.json` 읽어서 카드·하트 렌더링 |
+| `script.js` | 테마 토글, `data/projects.json`·`data/booth.json` 읽어서 카드·하트 렌더링, VRChat 섹션 접기 |
 | `swarm.js` / `swarm.css` | 스크롤 시 여러 커서가 블록을 "짓는" 빌드 애니메이션. JS 없음·`prefers-reduced-motion: reduce`·건너뛰기 선택(`localStorage` `swarm=off`) 시 동작 안 함. footer 버튼으로 다시 켜기 |
 | `data/projects.json` | 프로젝트 목록 |
 | `data/booth.json` | BOOTH 하트(위시리스트) 수. GitHub Actions가 갱신, 손으로 고치지 않음 |
@@ -78,6 +78,11 @@
   - 로컬: 이 폴더에서 `node scripts/update-booth.mjs` (테스트용 경로 지정: `--projects <파일> --out <파일>`)
 - 주의: public repo에서 60일간 활동(commit 등)이 없으면 GitHub가 schedule workflow를 자동으로 끔. 그때는 Actions 탭에서 다시 Enable
 
+## 접기
+
+- VRChat Gimmicks 섹션의 BOOTH 항목(하트 합계, 상점 링크, 상품 카드)은 기본으로 접힘. 섹션 제목을 누르면 펼침·접힘
+- 다른 블록도 접으려면 `h2` 안에 `<button class="fold-toggle" data-fold="<id>" aria-expanded="false">`, 접을 블록에 `<div class="fold-body" id="<id>" hidden="until-found">`
+
 ## 섹션 추가
 
 - `index.html`의 `<main>` 안 원하는 위치에 `<section class="section wrap" id="...">` + `h2` 추가, header nav에 링크 추가
@@ -97,4 +102,4 @@ python -m http.server 8000
 
 ## 이미지 출처
 
-`assets/`의 이미지는 모두 본인 저장소·상품 페이지에서 가져옴: `footprint-demo/docs/screenshots/`, `vrchat-*/docs/images/01_thumbnail.jpg`, `sleeve-roll.jpg`(BOOTH 상품 대표 이미지).
+`assets/`의 이미지는 모두 본인 저장소·상품 페이지에서 가져옴: `footprint-demo/docs/screenshots/`, `vrchat-*/docs/images/01_thumbnail.jpg`, `sleeve-roll.jpg`·`phone-spin.jpg`·`mahjong-halo.jpg`(BOOTH 상품 대표 이미지).

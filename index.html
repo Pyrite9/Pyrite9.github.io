@@ -21,7 +21,7 @@
     } catch (e) {}
   </script>
   <title>김동건 · KIM DONGGUN</title>
-  <meta name="description" content="백엔드 지망 개발자이자 VRChat 기믹 제작자 김동건의 포트폴리오. Portfolio of KIM DONGGUN, backend developer in training and VRChat gimmick maker.">
+  <meta name="description" content="네트워크 엔지니어 지망생이자 VRChat 기믹 제작자 김동건의 포트폴리오. Portfolio of KIM DONGGUN, aspiring network engineer and VRChat gimmick maker.">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="swarm.css">
   <script src="script.js" defer></script>
@@ -56,8 +56,8 @@
   <main id="main">
     <section class="hero wrap" id="top" aria-labelledby="hero-title">
       <h1 id="hero-title">김동건 <span class="name-en" lang="en">KIM DONGGUN</span></h1>
-      <p class="lead">백엔드 서버 엔지니어 목표. VRChat 아바타 기믹 제작 및 무료 배포.</p>
-      <p class="lead-en" lang="en">Backend developer in training. I also build and give away VRChat avatar gimmicks.</p>
+      <p class="lead">네트워크 엔지니어 목표. VRChat 아바타 기믹 제작 및 무료 배포.</p>
+      <p class="lead-en" lang="en">Aspiring network engineer. I also build and give away VRChat avatar gimmicks.</p>
       <ul class="hero-links">
         <li><a class="button primary" href="#projects">프로젝트 보기 <span lang="en">Projects</span></a></li>
         <li><a class="button" href="https://github.com/Pyrite9">GitHub</a></li>
@@ -69,16 +69,18 @@
       <h2 id="about-title">About <span class="h-sub">소개</span></h2>
       <div class="about-grid">
         <div class="prose">
-          <p>영진전문대학교 AI 소프트웨어 학과 2학년. 백엔드 서버 엔지니어 목표로 Spring Boot 기반 서비스 개발.</p>
-          <p class="en" lang="en">Second-year AI Software student at Yeungjin College, aiming to become a backend server engineer.</p>
-          <p>해군 세종대왕함에서 26개월 동안 정보통신병·정보통신부사관으로 근무. 함내 전산망과 서버, 통신 장비 운용.</p>
-          <p class="en" lang="en">26 months in the ROK Navy running shipboard networks, servers and communications.</p>
+          <p>영진전문대학교 AI 소프트웨어 학과 2학년. 네트워크 엔지니어 목표.</p>
+          <p class="en" lang="en">Second-year AI Software student at Yeungjin College, aiming to become a network engineer.</p>
+          <p>해군 세종대왕함에서 26개월 동안 정보통신병·정보통신부사관으로 근무. L2/L3 스위치, Cisco 라우터, UTM 등 함내 전산망과 서버, 통신 장비 운용.</p>
+          <p class="en" lang="en">26 months in the ROK Navy running shipboard networks (L2/L3 switches, Cisco routers, UTM), servers and communications.</p>
+          <p>학교 캡스톤에서는 팀 조장으로 Spring Boot·React 서비스 개발, Docker Compose와 nginx로 실행 환경 구성.</p>
+          <p class="en" lang="en">At school I lead a capstone team building a Spring Boot and React service, run with Docker Compose and nginx.</p>
           <p>개발 외 활동으로 VRChat 아바타용 기믹 제작, GitHub와 BOOTH에 무료 공개. 일본어·영어·한국어 문서 작성.</p>
           <p class="en" lang="en">On the side, I publish free VRChat gimmicks with documentation in Japanese, English and Korean.</p>
         </div>
         <dl class="facts">
           <div><dt>학교 <span lang="en">School</span></dt><dd>영진전문대학교 AI 소프트웨어 학과</dd></div>
-          <div><dt>목표 <span lang="en">Goal</span></dt><dd>Backend server engineer</dd></div>
+          <div><dt>목표 <span lang="en">Goal</span></dt><dd>Network engineer</dd></div>
           <div><dt>병역 <span lang="en">Service</span></dt><dd>대한민국 해군, 2024 – 2026</dd></div>
           <div><dt>GitHub</dt><dd><a href="https://github.com/Pyrite9">Pyrite9</a></dd></div>
         </dl>
@@ -104,18 +106,21 @@
          h2 (optionally .section-intro, .section-meta, .card-list), plus a nav link.
          Background bands alternate on their own and the build animation picks it up. -->
     <section class="section wrap" id="vrchat" aria-labelledby="vrchat-title">
-      <h2 id="vrchat-title">VRChat Gimmicks <span class="h-sub">VRChat 기믹</span></h2>
+      <h2 id="vrchat-title"><button type="button" class="fold-toggle" data-fold="vrchat-items" aria-expanded="false">VRChat Gimmicks <span class="h-sub">VRChat 기믹</span></button></h2>
       <p class="section-intro">VRChat 아바타용 기믹 무료 배포. Modular Avatar 기반, 문서는 일본어·영어·한국어 3개 국어. <span lang="en">Free avatar gimmicks built on Modular Avatar, documented in Japanese, English and Korean.</span></p>
+      <!-- BOOTH items: folded by default, the section title opens them (script.js, "Fold"). -->
+      <div class="fold-body" id="vrchat-items" hidden="until-found">
       <p class="section-meta" data-hearts-total>
         <a class="button" href="https://pyrite9.booth.pm/">BOOTH 상점 <span lang="en">Shop</span></a>
       </p>
       <div class="card-list vrchat-grid" data-list="vrchat"><p class="status">불러오는 중… <span lang="en">Loading</span></p></div>
+      </div>
     </section>
 
     <section class="section wrap" id="ai" aria-labelledby="ai-title">
       <h2 id="ai-title">Working with AI <span class="h-sub">AI와 일하는 방식</span></h2>
       <p class="ai-principle">판단과 검증은 사람, 구현과 측정은 AI. <span lang="en">People decide and verify. AI builds and measures.</span></p>
-      <p class="section-intro">VRChat 기믹 4종을 AI 코딩 에이전트(Claude Code)와 함께 개발. 본인의 몫은 코드를 직접 타이핑한 양이 아니라 무엇을 만들지 정하고 결과를 어떻게 검증했는지. <span lang="en">I decide what to build and how to verify it; the agent writes the code.</span></p>
+      <p class="section-intro">VRChat 기믹 6종을 AI 코딩 에이전트(Claude Code)와 함께 개발. 본인의 몫은 코드를 직접 타이핑한 양이 아니라 무엇을 만들지 정하고 결과를 어떻게 검증했는지. <span lang="en">I decide what to build and how to verify it; the agent writes the code.</span></p>
 
       <div class="ai-roles">
         <section class="ai-role is-human" aria-labelledby="ai-role-human">
@@ -280,12 +285,14 @@
           <h3 id="ai-stats-title" class="track-title small">숫자 <span class="h-sub" lang="en">Numbers</span></h3>
           <p class="ai-stats-label">commit 수 <span lang="en">Commits</span></p>
           <ul class="ai-bars">
-            <li style="--v: 235"><span>Pulse Watch</span><b>235</b></li>
-            <li style="--v: 206"><span>Sleeve Roll</span><b>206</b></li>
-            <li style="--v: 127"><span>Drink Can</span><b>127</b></li>
-            <li style="--v: 71"><span>Wheelchair</span><b>71</b></li>
+            <li style="--v: 300"><span>Pulse Watch</span><b>300</b></li>
+            <li style="--v: 294"><span>Sleeve Roll</span><b>294</b></li>
+            <li style="--v: 245"><span>Mahjong Halo</span><b>245</b></li>
+            <li style="--v: 219"><span>Wheelchair</span><b>219</b></li>
+            <li style="--v: 142"><span>Drink Can</span><b>142</b></li>
+            <li style="--v: 69"><span>Phone Spin</span><b>69</b></li>
           </ul>
-          <p class="ai-note">개발 repo 기준, 거의 전부 AI co-author 표기</p>
+          <p class="ai-note">2026.12.29 개발 repo 기준, 거의 전부 AI co-author 표기</p>
           <p class="ai-stats-label">Drink Can 한 프로젝트 <span lang="en">One project</span></p>
           <dl class="ai-tiles">
             <div><dt>C#</dt><dd>약 7,000줄</dd></div>
@@ -303,16 +310,16 @@
       <h2 id="skills-title">Skills <span class="h-sub">기술</span></h2>
       <div class="skill-grid">
         <div>
+          <h3>Network / Infra</h3>
+          <ul class="chips"><li>Cisco Networking</li><li>L2/L3 스위치 <span lang="en">Switch</span></li><li>UTM (AhnLab TrusGuard)</li><li>Linux (Arch, Ubuntu)</li><li>VMware</li><li>Docker</li><li>nginx</li></ul>
+        </div>
+        <div>
           <h3>Backend</h3>
           <ul class="chips"><li>Java</li><li>Spring Boot 3</li><li>JPA</li><li>Spring Security (JWT)</li><li>PostgreSQL</li><li>SQL (Oracle)</li><li>Python</li></ul>
         </div>
         <div>
           <h3>Frontend</h3>
           <ul class="chips"><li>React</li><li>JavaScript</li><li>HTML / CSS</li></ul>
-        </div>
-        <div>
-          <h3>Infra / Network</h3>
-          <ul class="chips"><li>Docker</li><li>Linux (Arch, Ubuntu)</li><li>VMware</li><li>Cisco Networking</li></ul>
         </div>
         <div>
           <h3>VRChat / Unity</h3>

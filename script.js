@@ -202,6 +202,25 @@
     .catch(() => showError("프로젝트 목록 불러오기 실패. (Could not load the project list.)"));
 })();
 
+/* ---------- Fold (BOOTH items) ----------
+   A title button shows or hides the block named in data-fold. hidden="until-found"
+   keeps the folded text searchable with find-in-page where supported. */
+(() => {
+  for (const button of document.querySelectorAll("[data-fold]")) {
+    const body = document.getElementById(button.dataset.fold);
+    if (!body) continue;
+    const sync = (open) => button.setAttribute("aria-expanded", String(open));
+    button.addEventListener("click", () => {
+      const open = body.hasAttribute("hidden");
+      if (open) body.removeAttribute("hidden");
+      else body.setAttribute("hidden", "until-found");
+      sync(open);
+    });
+    // Find-in-page opened it: keep the button in step.
+    body.addEventListener("beforematch", () => sync(true));
+  }
+})();
+
 /* ---------- Generation stepper (Working with AI) ----------
    Without JS the generations stay a plain list. With JS they become tabs:
    click, or move focus with arrow keys / Home / End, to show one generation. */

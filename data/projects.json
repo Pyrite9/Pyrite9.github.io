@@ -6,7 +6,7 @@
     "featured": true,
     "summary_ko": "조별과제에서 누가 언제 무엇을 했는지 기록으로 남기고, 동료평가 때 그 기록을 근거로 보여 주는 서비스. 원칙은 \"판단은 사람, 시스템은 근거만\" — 점수·순위·진척률 계산 없음.",
     "summary_en": "Team-project activity log and peer-review support service. The system shows evidence; people make the judgement.",
-    "stack": ["Spring Boot 3", "JPA", "Spring Security (JWT)", "PostgreSQL", "Docker", "React"],
+    "stack": ["Spring Boot 3", "JPA", "Spring Security (JWT)", "PostgreSQL", "Docker", "nginx", "React"],
     "links": {
       "repo": "https://github.com/Pyrite9/footprint-demo",
       "demo": "https://pyrite9.github.io/MyCapstone/"
@@ -16,10 +16,21 @@
     "highlights_ko": [
       "팀 조장 (team lead)",
       "기능 15개, 단위 업무 29개 구현",
-      "docker compose up -d --build 한 번으로 실행",
+      "nginx reverse proxy·API·PostgreSQL·MinIO 컨테이너 4개 구성, docker compose up -d --build 한 번으로 실행",
       "삭제·취소도 기록을 지우지 않고 상태로 남김",
       "영진전문대 AI소프트웨어과 시스템설계 2026-2학기 3조 캡스톤"
     ]
+  },
+  {
+    "id": "footprint",
+    "track": "backend",
+    "title": "footprint 팀 개발",
+    "summary_ko": "발자국 데모를 바탕으로 조원이 파트를 나눠 새로 만드는 저장소 (2026.11 ~ ). 조장으로 PR 검토·병합.",
+    "summary_en": "Team rebuild of footprint. I review and merge the PRs.",
+    "stack": ["Spring Boot 3", "React", "Docker", "GitHub Actions"],
+    "links": { "repo": "https://github.com/Pyrite9/footprint" },
+    "image": null,
+    "highlights_ko": []
   },
   {
     "id": "mycapstone",
@@ -60,6 +71,38 @@
     "link_labels": { "repo": "Class", "repo2": "Study" },
     "image": null,
     "highlights_ko": []
+  },
+  {
+    "id": "vrchat-phone-spin",
+    "track": "vrchat",
+    "published_at": "2026-12-25",
+    "title": "Phone Spin",
+    "summary_ko": "손끝에 폰을 얹고 돌리는 기믹. VR에서는 반대 손으로 치거나 손을 뒤집어서, Desktop에서는 메뉴로 돌림. 화면과 뒷면 이미지 변경 가능.",
+    "summary_en": "Spin a phone on your fingertip: hit it or flip your hand in VR, use the menu on desktop.",
+    "stack": ["C#", "Unity", "Modular Avatar", "NDMF"],
+    "links": {
+      "repo": "https://github.com/Pyrite9/vrchat-phone-spin",
+      "booth": "https://pyrite9.booth.pm/items/9512738",
+      "video": "https://youtu.be/-D1Y3O1TXLc"
+    },
+    "image": { "src": "assets/phone-spin.jpg", "width": 1200, "height": 1200, "alt": "Pyrite9 Phone Spin 썸네일" },
+    "highlights_ko": ["무료 배포", "README 3개 국어(JP/EN/KR)"]
+  },
+  {
+    "id": "vrchat-mahjong-halo",
+    "track": "vrchat",
+    "published_at": "2026-12-21",
+    "title": "Mahjong Halo",
+    "summary_ko": "마작패가 아바타를 공전하는 기믹. 머리 위 헤일로를 끌어내리면 허리 링이 되고, 몸 앞에 손패로 모으면 화료.",
+    "summary_en": "Mahjong tiles orbit your avatar as a halo or waist ring, then gather into a winning hand.",
+    "stack": ["C#", "Unity", "Modular Avatar", "NDMF"],
+    "links": {
+      "repo": "https://github.com/Pyrite9/vrchat-mahjong-halo",
+      "booth": "https://pyrite9.booth.pm/items/9468022",
+      "video": "https://youtu.be/AgzB0B2oTD4"
+    },
+    "image": { "src": "assets/mahjong-halo.jpg", "width": 1200, "height": 1200, "alt": "Pyrite9 Mahjong Halo 썸네일" },
+    "highlights_ko": ["무료 배포", "README 3개 국어(JP/EN/KR)"]
   },
   {
     "id": "vrchat-sleeve-roll",
@@ -121,7 +164,21 @@
       "booth": "https://pyrite9.booth.pm/items/9004771"
     },
     "image": { "src": "assets/wheelchair.jpg", "width": 1200, "height": 1200, "alt": "Pyrite9 Wheelchair 썸네일" },
-    "highlights_ko": ["무료 배포, 현재 1.1.2", "README 3개 국어(JP/EN/KR)"]
+    "highlights_ko": ["무료 배포, 현재 1.2.1", "README 3개 국어(JP/EN/KR)"]
+  },
+  {
+    "id": "vrchat-unity-notes",
+    "track": "tools",
+    "title": "Unity Field Notes",
+    "summary_ko": "VRChat 아바타를 Unity로 만들며 정리한 규칙 모음. 한국어·일본어·영어.",
+    "summary_en": "Rules for making VRChat avatars in Unity (ko/ja/en).",
+    "stack": ["HTML", "Unity"],
+    "links": {
+      "repo": "https://github.com/Pyrite9/vrchat-unity-notes",
+      "demo": "https://pyrite9.github.io/vrchat-unity-notes/"
+    },
+    "image": null,
+    "highlights_ko": []
   },
   {
     "id": "maplestory-janus-timer",

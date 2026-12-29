@@ -341,6 +341,33 @@ h1 {
 }
 .section-intro { margin: -0.5rem 0 1.5rem; color: var(--muted); }
 
+/* Section title that opens and closes the block below it */
+.fold-toggle {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.fold-toggle::before {
+  content: "";
+  display: inline-block;
+  width: 0.4em;
+  height: 0.4em;
+  margin-inline: 0.1em 0.5em;
+  vertical-align: 0.18em;
+  border: solid var(--accent);
+  border-width: 0 0.12em 0.12em 0;
+  rotate: -45deg;
+}
+.fold-toggle[aria-expanded="true"]::before { rotate: 45deg; }
+.fold-toggle:hover { color: var(--accent); }
+.section-intro:has(+ .fold-body[hidden]) { margin-bottom: 0; }
+
 .prose p { margin: 0 0 0.2rem; max-width: 40em; }
 .prose p.en { color: var(--muted); font-size: 0.9375rem; margin-bottom: 1.1rem; }
 
@@ -519,6 +546,7 @@ h1 {
 /* ---------- Motion (opt-in only) ---------- */
 @media (prefers-reduced-motion: no-preference) {
   .card { transition: border-color 0.2s, translate 0.2s; }
+  .fold-toggle::before { transition: rotate 0.2s; }
   .card:hover { border-color: var(--accent); translate: 0 -2px; }
 }
 .card:hover { border-color: var(--accent); }
@@ -1087,7 +1115,7 @@ main > .section:nth-of-type(even)::before { background: var(--band); }
 }
 .ai-bars b {
   justify-self: start;
-  width: calc(var(--v) / 235 * 100%);
+  width: calc(var(--v) / 300 * 100%);
   min-width: 2.75rem;
   padding: 0.15rem 0.5rem;
   border-radius: 4px;
