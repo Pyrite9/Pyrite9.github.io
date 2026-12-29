@@ -1,17 +1,23 @@
 {
-  "updated_at": "2026-12-29T14:56:04.388Z",
+  "updated_at": "2026-12-29T23:30:32.688Z",
   "items": {
     "9004771": {
-      "wish_lists_count": 3009
+      "wish_lists_count": 3012
     },
     "9038058": {
       "wish_lists_count": 2100
     },
     "9072249": {
-      "wish_lists_count": 3305
+      "wish_lists_count": 3309
     },
     "9111596": {
-      "wish_lists_count": 3248
+      "wish_lists_count": 3253
+    },
+    "9468022": {
+      "wish_lists_count": 366
+    },
+    "9512738": {
+      "wish_lists_count": 224
     }
   }
 }
